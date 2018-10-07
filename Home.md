@@ -6,3 +6,9 @@
 
 ### XIPs !
 —— **EDX impovement proposals**  
+
+
+| NO | brief | state | detail |
+| --- | :---: | :---: | :---: |
+| XIP101 | Maskable Receiption | draft |... |
+| [XIP201](?file=001-Data Structors/001-Transaction) | Typed Transaction | draft |... |

@@ -49,5 +49,7 @@ SubToken maybe used as anchor of any side chains in only 3 steps
 
 ** note **
 
-  1. Verification routine will "CREATE" and "DISTRIBUTE" sub-token
+  1. Verification routine will "CREATE" and "AWARD" sub-token  to those block's coinBase
   2. Well-formed block is formatted as [Block Format](https://)
+  3. Verification will do sub-token transfer according to the block's request
+  4. Verification routine is automatically called on well-formed data block arrival.
